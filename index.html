@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Suxnix Navbar</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container-fluid px-lg-5">
+
+      <!-- LOGO -->
+      <a class="navbar-brand" href="#">
+        <img src="//suxnix-dev.myshopify.com/cdn/shop/files/logo.png?v=1735561122" class="logo">
+      </a>
+
+      <!-- MOBILE BUTTON -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse" id="navMenu">
+
+        <ul class="navbar-nav mx-auto">
+
+          <!-- HOME DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              Home
+            </a>
+
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="#">Home One</a></li>
+              <li><a class="dropdown-item" href="#">Home Two</a></li>
+              <li><a class="dropdown-item" href="#">Home Three</a></li>
+            </ul>
+          </li>
+
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Features</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Product</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Ingredient</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Pricing</a>
+          </li>
+
+
+          <!-- SHOP DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              Shop
+            </a>
+
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item">Our Shop</a></li>
+              <li><a class="dropdown-item">Shop Details</a></li>
+              <li><a class="dropdown-item">Cart Page</a></li>
+              <li><a class="dropdown-item">Login Page</a></li>
+              <li><a class="dropdown-item">Register</a></li>
+            </ul>
+          </li>
+
+
+          <!-- NEWS DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              News
+            </a>
+
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item">Our Blog</a></li>
+              <li><a class="dropdown-item">Blog Details</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contacts</a>
+          </li>
+
+        </ul>
+
+        <!-- RIGHT ICONS -->
+        <div class="nav-icons">
+
+          <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge">0</span>
+          </div>
+
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <div class="grid-icon">
+            <i class="fa-solid fa-grip"></i>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.custom-navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('navbar-scrolled');
+        navbar.style.background = '#fff';
+        navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+      } else {
+        navbar.classList.remove('navbar-scrolled');
+        navbar.style.background = 'transparent';
+        navbar.style.boxShadow = 'none';
+      }
+    });
+  </script>
+
+
+  <!--Hero section start form here-->
+  <section class="hero-section">
+    <div class="container text-center position-relative">
+
+      <!-- Top small text -->
+      <p class="hero-subtext">.. INCREASED ENERGY WITH SUXNIX ..</p>
+
+      <!-- Heading -->
+      <h1 class="hero-title">
+        MIX PROTEIN PROVIDED WAY <br>
+        TO GROWTH
+      </h1>
+
+      <!-- Image Stack -->
+      <div class="hero-image-wrapper">
+
+        <!-- Button positioned on top of image -->
+        <a href="#shop" class="hero-btn">Shop Now</a>
+
+        <!-- Green Background Image -->
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_round_bg_b113813b-23c3-450b-846b-d4d4d9541856.png?v=1736613043&width=1200"
+          alt="Green Background" class="hero-bg">
+
+        <!-- Product Image -->
+        <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_img01_4dfc6924-a7d3-4e69-abc4-4e1199127900.png"
+          alt="Product" class="hero-product">
+      </div>
+
+      <!-- Decorative Elements -->
+      <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape01.png?v=1735621648&width=200"
+        class="leaf left-leaf" alt="leaf">
+
+      <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape02.png?v=1736613175&width=200"
+        class="leaf right-leaf" alt="leaf">
+
+      <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape03.png?v=1736613185&width=200"
+        class="powder left-powder" alt="powder">
+
+      <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape04.png?v=1736613185&width=200"
+        class="powder right-powder" alt="powder">
+
+    </div>
+  </section>
+
+  <!--Brand section-->
+  <section class="brand-section py-5">
+    <div class="container text-center">
+
+      <!-- Heading -->
+      <div class="brand-heading d-flex align-items-center justify-content-center mb-4">
+        <span class="line"></span>
+        <h6 class="mx-3 mb-0">PERFECT BRAND IS FEATURED ON</h6>
+        <span class="line"></span>
+      </div>
+
+      <!-- Continuous Brand Slider -->
+      <div class="brand-slider">
+        <div class="brand-track">
+          <!-- Original logos -->
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_01.png?v=1736574801"
+              alt="Brand 1"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_02.png?v=1736574801"
+              alt="Brand 2"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_03.png?v=1736574801"
+              alt="Brand 3"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_04.png?v=1736574801"
+              alt="Brand 4"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_05.png?v=1736574801"
+              alt="Brand 5"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_06.png?v=1736574801"
+              alt="Brand 6"></div>
+          <!-- Duplicated for infinite scroll -->
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_01.png?v=1736574801"
+              alt="Brand 1"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_02.png?v=1736574801"
+              alt="Brand 2"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_03.png?v=1736574801"
+              alt="Brand 3"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_04.png?v=1736574801"
+              alt="Brand 4"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_05.png?v=1736574801"
+              alt="Brand 5"></div>
+          <div class="brand-item"><img src="https://suxnix-dev.myshopify.com/cdn/shop/files/brand_06.png?v=1736574801"
+              alt="Brand 6"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="feature-section">
+
+    <div class="container">
+
+      <div class="row align-items-center">
+
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6">
+
+          <div class="row g-5">
+
+            <!-- ITEM -->
+            <div class="col-md-6">
+              <div class="feature-box">
+                <div class="icon-circle">
+                  <i class="fa-solid fa-apple-whole"></i>
+                </div>
+                <h4>Multi Fruits Flavour</h4>
+                <p>A thing added to something else in order to complete or enhance it.</p>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="col-md-6">
+              <div class="feature-box">
+                <div class="icon-circle">
+                  <i class="fa-solid fa-flask"></i>
+                </div>
+                <h4>Flower Formula</h4>
+                <p>A thing added to something else in order to complete or enhance it.</p>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="col-md-6">
+              <div class="feature-box">
+                <div class="icon-circle">
+                  <i class="fa-solid fa-weight-scale"></i>
+                </div>
+                <h4>Fishbone Diagram</h4>
+                <p>A thing added to something else in order to complete or enhance it.</p>
+              </div>
+            </div>
+
+            <!-- ITEM -->
+            <div class="col-md-6">
+              <div class="feature-box">
+                <div class="icon-circle">
+                  <i class="fa-solid fa-fire"></i>
+                </div>
+                <h4>100% Fat Blasting</h4>
+                <p>A thing added to something else in order to complete or enhance it.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- RIGHT IMAGE -->
+        <div class="col-lg-6 text-center">
+
+          <img
+            src="//suxnix-dev.myshopify.com/cdn/shop/files/features_img_00ec7c4b-95e1-4661-b180-7c2bd4db7ebb.png?v=1736613975"
+            class="feature-img">
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Brand section auto-scroll is now handled by CSS animation for smoother 50s speed -->
+
+  <section class="product-section">
+
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- LEFT IMAGE AREA -->
+        <div class="col-lg-6 product-left">
+
+          <!-- Dotted Background -->
+          <div class="dot-bg"></div>
+
+          <!-- Main Product -->
+          <img src="//suxnix-dev.myshopify.com/cdn/shop/files/features_product01.png?v=1736660782" class="product-img">
+
+          <!-- Bottom Left Decorative Image -->
+          <img src="//suxnix-dev.myshopify.com/cdn/shop/files/features_product_shape01.png?v=1736660782"
+            class="bottom-left-img">
+
+        </div>
+
+
+        <!-- RIGHT CONTENT -->
+        <div class="col-lg-6 product-content">
+
+          <h1>SERIOUS MASS</h1>
+
+          <h5 class="sub-text">High-strength, 5000IU</h5>
+
+          <p>
+            Vitamin D3 supplements are commonly recommended for people at risk for vitamin D deficiency. Low vitamin D
+            levels cause depression, fatigue, and muscle weakness.
+          </p>
+
+
+          <div class="price-box mt-0">
+            <a href="#" class="shop-btn">Shop Now</a>
+
+            <div class="price">
+              <span class="new">$89.99</span>
+              <span class="old">$117.99</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RESTORED RIGHT LEAF IMAGE -->
+    <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape02.png?v=1736613175&width=300"
+      class="leaf-img">
+
+    <!-- Right Side Dots -->
+    <div class="dot-bg-right"></div>
+
+  </section>
+
+
+  <section class="protein-section">
+
+    <!-- Left Leaf -->
+    <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape01.png?v=1735621648&width=200"
+      class="protein-leaf">
+
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6 protein-left">
+
+          <h1 class="protein-title">PROTEIN WHEY</h1>
+
+          <p class="sub-text">High-strength, 4000IU</p>
+
+          <p class="desc">
+            Vitamin D3 supplements are commonly recommended for people at risk for vitamin D deficiency.
+            Low vitamin D levels cause depression, fatigue, and muscle weakness.
+          </p>
+
+          <div class="price-wrap">
+            <button class="shop-btn">Shop Now</button>
+
+            <span class="new-price">$59.99</span>
+            <span class="old-price">$79.99</span>
+          </div>
+
+        </div>
+
+
+        <!-- RIGHT IMAGES -->
+        <div class="col-lg-6 text-center position-relative protein-right">
+
+          <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/features_product02.png?v=1736661941"
+            class="bottle-img">
+
+          <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/features_product_shape02.png?v=1736661941"
+            class="aloe-img">
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="mass-section">
+
+    <!-- RIGHT SIDE LEAF BETWEEN SECTIONS -->
+    <img src="//suxnix-dev.myshopify.com/cdn/shop/files/banner_shape02.png?v=1736613175&width=300" class="right-leaf">
+
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- LEFT SIDE -->
+        <div class="col-lg-6 mass-left">
+
+          <div class="image-wrapper">
+
+            <!-- Packet Image -->
+            <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/features_product03.png?v=1736661972"
+              class="packet-img">
+
+            <!-- Bottom Leaf -->
+            <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/features_product_shape03.png?v=1736661972"
+              class="bottom-leaf">
+
+          </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+        <div class="col-lg-6 mass-right">
+
+          <h1 class="mass-title">MAX MASS 3XL</h1>
+
+          <p class="sub-text">High-strength, 4000IU</p>
+
+          <p class="desc">
+            Vitamin D3 supplements are commonly recommended for people at risk for vitamin D deficiency.
+            Low vitamin D levels cause depression, fatigue, and muscle weakness.
+          </p>
+
+          <div class="price-box">
+
+            <button class="mass-btn">Shop Now</button>
+
+            <span class="new-price">$69.99</span>
+            <span class="old-price">$89.99</span>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="premium-product-slider">
+    <div class="container-fluid">
+      <div class="swiper productSwiper" style="overflow: visible;">
+        <div class="swiper-wrapper">
+
+          <!-- CARD 1 -->
+          <div class="swiper-slide">
+            <div class="product-card">
+              <div class="product-card-top">
+                <div class="bg-arc arc-green"></div>
+                <img src="//suxnix-dev.myshopify.com/cdn/shop/files/home_shop_thumb01.png?v=1737721978"
+                  class="product-img">
+              </div>
+              <div class="product-card-bottom">
+                <h5 class="product-name">ANTIAGING AND LONGEVITY</h5>
+                <p class="product-price">Tk 49.99</p>
+                <div class="rating">⭐⭐⭐⭐⭐ <span>(30)</span></div>
+                <div class="product-actions">
+                  <button class="cart-round-btn"><i class="fas fa-shopping-basket"></i></button>
+                  <button class="buy-now-btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="swiper-slide">
+            <div class="product-card">
+              <div class="product-card-top">
+                <div class="bg-arc arc-purple"></div>
+                <img src="//suxnix-dev.myshopify.com/cdn/shop/files/home_shop_thumb03.png?v=1738166815"
+                  class="product-img">
+              </div>
+              <div class="product-card-bottom">
+                <h5 class="product-name">BOX FULL OF MUSCLES</h5>
+                <p class="product-price">Tk 85.99</p>
+                <div class="rating">⭐⭐⭐⭐⭐ <span>(30)</span></div>
+                <div class="product-actions">
+                  <button class="cart-round-btn"><i class="fas fa-shopping-basket"></i></button>
+                  <button class="buy-now-btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="swiper-slide">
+            <div class="product-card">
+              <div class="product-card-top">
+                <div class="bg-arc arc-blue"></div>
+                <img src="//suxnix-dev.myshopify.com/cdn/shop/files/home_shop_thumb04.png?v=1738166199"
+                  class="product-img">
+              </div>
+              <div class="product-card-bottom">
+                <h5 class="product-name">PROTEIN POWDER 2KG</h5>
+                <p class="product-price">Tk 85.99</p>
+                <div class="rating">⭐⭐⭐⭐⭐ <span>(30)</span></div>
+                <div class="product-actions">
+                  <button class="cart-round-btn"><i class="fas fa-shopping-basket"></i></button>
+                  <button class="buy-now-btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="swiper-slide">
+            <div class="product-card">
+              <div class="product-card-top">
+                <div class="bg-arc arc-dark-blue"></div>
+                <img src="//suxnix-dev.myshopify.com/cdn/shop/files/home_shop_thumb02.png?v=1738166857"
+                  class="product-img">
+              </div>
+              <div class="product-card-bottom">
+                <h5 class="product-name">WHEY PROTEIN POWDER</h5>
+                <p class="product-price">Tk 49.99</p>
+                <div class="rating">⭐⭐⭐⭐⭐ <span>(30)</span></div>
+                <div class="product-actions">
+                  <button class="cart-round-btn"><i class="fas fa-shopping-basket"></i></button>
+                  <button class="buy-now-btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ARROWS -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+        <!-- PAGINATION -->
+        <div class="swiper-pagination"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".productSwiper", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      centeredSlides: false,
+      loop: true,
+      autoplay: {
+        delay: 20000,
+        disableOnInteraction: false,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        0: { slidesPerView: 1.2, spaceBetween: 15 },
+        576: { slidesPerView: 2, spaceBetween: 20 },
+        992: { slidesPerView: 3, spaceBetween: 25 },
+        1200: { slidesPerView: 3, spaceBetween: 30 },
+      }
+    });
+  </script>
+
+  <!--Video section -->
+
+  <section class="video-hero-section">
+    <div class="video-bg-overlay"
+      style="background-image: url('https://suxnix-dev.myshopify.com/cdn/shop/files/video_bg.jpg?v=1613700000');"></div>
+
+    <div class="video-content container">
+      <a href="#" class="play-btn" data-youtube-url="https://www.youtube.com/embed/EngW7tLk6R8?autoplay=1">
+        <i class="fas fa-play"></i>
+        <span class="ripple ripple-1"></span>
+        <span class="ripple ripple-2"></span>
+      </a>
+    </div>
+  </section>
+
+  <div id="videoModal" class="video-modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <div class="video-container">
+        <iframe id="youtubeVideo" src="" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  <!-- End of Video Modal -->
+
+  <!-- Video Modal Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const playBtn = document.querySelector('.play-btn');
+      const modal = document.getElementById('videoModal');
+      const closeBtn = document.querySelector('.close-btn');
+      const iframe = document.getElementById('youtubeVideo');
+      let videoUrl = '';
+
+      // Open Modal
+      playBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        videoUrl = this.getAttribute('data-youtube-url');
+        iframe.src = videoUrl;
+        modal.style.display = 'flex';
+      });
+
+      // Close Modal Function
+      function closeModal() {
+        modal.style.display = 'none';
+        iframe.src = ''; // Stop video by resetting src
+      }
+
+      // Close on 'X' click
+      closeBtn.addEventListener('click', closeModal);
+
+      // Close on click outside the content
+      window.addEventListener('click', function (e) {
+        if (e.target == modal) {
+          closeModal();
+        }
+      });
+    });
+  </script>
+  <!-- End of Video Section -->
+
+  <!-- Stats Counter Section -->
+  <section class="stats-counter-section">
+    <!-- Decorative Leaves -->
+    <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape01.png?v=1735621648&width=200"
+      class="stat-leaf stat-leaf-left" alt="leaf decoration">
+    <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/banner_shape02.png?v=1736613175&width=200"
+      class="stat-leaf stat-leaf-right" alt="leaf decoration">
+
+    <div class="container">
+      <div class="stats-wrapper">
+
+        <div class="stat-card">
+          <div class="progress-container">
+            <svg class="progress-ring" width="100" height="100">
+              <circle class="progress-ring__circle-bg" stroke="#f3f3f3" stroke-width="12" fill="transparent" r="40"
+                cx="50" cy="50" />
+              <circle class="progress-ring__circle" stroke="#faa432" stroke-width="6" stroke-dasharray="251.2"
+                stroke-dashoffset="251.2" data-target="87.9" fill="transparent" r="40" cx="50" cy="50" />
+            </svg>
+            <span class="progress-label">65%</span>
+          </div>
+          <div class="stat-content">
+            <h3>ACTIVE MEMBERS</h3>
+            <p>Yes we did it asap software</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="progress-container">
+            <svg class="progress-ring" width="100" height="100">
+              <circle class="progress-ring__circle-bg" stroke="#f3f3f3" stroke-width="12" fill="transparent" r="40"
+                cx="50" cy="50" />
+              <circle class="progress-ring__circle" stroke="#faa432" stroke-width="6" stroke-dasharray="251.2"
+                stroke-dashoffset="251.2" data-target="25.1" fill="transparent" r="40" cx="50" cy="50" />
+            </svg>
+            <span class="progress-label">90%</span>
+          </div>
+          <div class="stat-content">
+            <h3>PROJECTS DONE</h3>
+            <p>Yes we did it asap software</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="progress-container">
+            <svg class="progress-ring" width="100" height="100">
+              <circle class="progress-ring__circle-bg" stroke="#f3f3f3" stroke-width="12" fill="transparent" r="40"
+                cx="50" cy="50" />
+              <circle class="progress-ring__circle" stroke="#faa432" stroke-width="6" stroke-dasharray="251.2"
+                stroke-dashoffset="251.2" data-target="37.7" fill="transparent" r="40" cx="50" cy="50" />
+            </svg>
+            <span class="progress-label">85%</span>
+          </div>
+          <div class="stat-content">
+            <h3>GET REWARDS</h3>
+            <p>Yes we did it asap software</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- End of Stats Counter Section -->
+
+
+
+
+
+  <!-- Stats Animation Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const observerOptions = {
+        threshold: 0.5
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const circles = entry.target.querySelectorAll('.progress-ring__circle');
+            circles.forEach(circle => {
+              const targetOffset = circle.getAttribute('data-target');
+              circle.style.strokeDashoffset = targetOffset;
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      const statsSection = document.querySelector('.stats-counter-section');
+      if (statsSection) {
+        observer.observe(statsSection);
+      }
+    });
+  </script>
+
+  <section class="ingredient-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- LEFT IMAGE -->
+        <div class="col-lg-6 col-md-12 text-center bottle-area">
+
+          <!-- Leaf Background -->
+          <img
+            src="https://suxnix-dev.myshopify.com/cdn/shop/files/ingredients_shape_3fd21533-6d88-4ac8-af2f-415082b53a2c.png?v=1737135925"
+            class="leaf-bg">
+
+          <!-- Bottle Image -->
+          <img
+            src="//suxnix-dev.myshopify.com/cdn/shop/files/ingredients_img_935aff4a-681c-4796-b32f-2c04b1334309.png?v=1737135850"
+            class="img-fluid bottle-img">
+
+        </div>
+
+
+        <!-- RIGHT CONTENT -->
+        <div class="col-lg-6 col-md-12">
+
+          <p class="top-text">• INCREASED ENERGY WITH SUXNIX •</p>
+
+          <h2 class="main-heading">
+            SUXNIX INGREDIENTS
+          </h2>
+
+
+          <div class="row feature-box">
+
+            <!-- ITEM 1 -->
+            <div class="col-md-6 col-12 feature-item">
+              <img
+                src="//suxnix-dev.myshopify.com/cdn/shop/files/ingredients_item01_e2ff04ee-49fd-4493-8a4a-3c4ab47d124f.png?v=1737135924">
+              <h5>Helps You Stick To Your Diet</h5>
+              <p>A thing added to something else in order to complete or enhance it.</p>
+            </div>
+
+            <!-- ITEM 2 -->
+            <div class="col-md-6 col-12 feature-item">
+              <img src="//suxnix-dev.myshopify.com/cdn/shop/files/ingredients_item02.png?v=1737135925">
+              <h5>Only 3g Net Carbs</h5>
+              <p>A thing added to something else in order to complete or enhance it.</p>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="col-md-6 col-12 feature-item">
+              <img src="//suxnix-dev.myshopify.com/cdn/shop/files/ingredients_item03.png?v=1737135924">
+              <h5>Fuel Your Body</h5>
+              <p>A thing added to something else in order to complete or enhance it.</p>
+            </div>
+
+            <!-- ITEM 4 -->
+            <div class="col-md-6 col-12 feature-item">
+              <img src="//suxnix-dev.myshopify.com/cdn/shop/files/ingredients_item04.png?v=1737135925">
+              <h5>Clean Ingredients Only</h5>
+              <p>A thing added to something else in order to complete or enhance it.</p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="formula-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6 col-md-12 content-area">
+
+          <p class="sub-title">.. SUXNIX FORMULA ..</p>
+
+          <h2 class="main-title">
+            WHY WE CHOSE THIS
+            <br> FORMULA
+          </h2>
+
+          <a href="#" class="btn formula-btn">
+            KNOW MORE
+          </a>
+
+        </div>
+
+
+        <!-- RIGHT IMAGE -->
+        <div class="col-lg-6 col-md-12 text-center image-area">
+
+          <div class="formula-image-container">
+            <img src="//suxnix-dev.myshopify.com/cdn/shop/files/formula_img.png?v=1737136420" class="img-fluid">
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-section">
+    <div class="container">
+
+      <!-- HEADING -->
+      <div class="text-center mb-5">
+        <p class="package-subtitle">.. SUXNIX PLANS ..</p>
+        <h2 class="package-title">SUPPLEMENT PACKAGES</h2>
+      </div>
+
+
+      <div class="row justify-content-center">
+
+        <!-- CARD 1 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="package-card">
+            <div class="package-card-header">
+              <h3>1 BOTTLE OF SUXNIX</h3>
+              <p>(1 X 250 Veggie Caps Bottle)</p>
+            </div>
+
+            <div class="package-img">
+              <img src="//suxnix-dev.myshopify.com/cdn/shop/files/pricing_01.png?v=1737217949" alt="Product">
+            </div>
+
+            <div class="package-price">
+              <span class="currency">$</span>
+              <span class="amount">69</span>
+              <span class="per">Per Bottle</span>
+            </div>
+
+            <div class="package-details">
+              <p class="total">($69 TOTAL)</p>
+              <p class="savings">SAVE 14%</p>
+              <p class="shipping">+ Free Shipping</p>
+            </div>
+
+            <a href="#" class="package-buy-btn">
+              <span class="package-buy-btn-text">BUY NOW</span>
+              <small>365 DAY FULL MONEY BACK GUARANTEED</small>
+            </a>
+          </div>
+        </div>
+
+
+        <!-- CARD 2 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="package-card active">
+            <div class="package-badge popular">★ MOST POPULAR ★</div>
+            <div class="package-card-header">
+              <h3>3 BOTTLE OF SUXNIX</h3>
+              <p>(1 X 250 Veggie Caps Bottle)</p>
+            </div>
+
+            <div class="package-img">
+              <img src="//suxnix-dev.myshopify.com/cdn/shop/files/pricing_02.png?v=1737217949" alt="Product">
+            </div>
+
+            <div class="package-price">
+              <span class="currency">$</span>
+              <span class="amount">69</span>
+              <span class="per">Per Bottle</span>
+            </div>
+
+            <div class="package-details">
+              <p class="total">($207 TOTAL)</p>
+              <p class="savings">SAVE 14%</p>
+              <p class="shipping">+ Free Shipping</p>
+            </div>
+
+            <a href="#" class="package-buy-btn">
+              <span class="package-buy-btn-text">BUY NOW</span>
+              <small>365 DAY FULL MONEY BACK GUARANTEED</small>
+            </a>
+          </div>
+        </div>
+
+
+        <!-- CARD 3 -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="package-card">
+            <div class="package-badge value">✓ BEST VALUE</div>
+            <div class="package-card-header">
+              <h3>6 BOTTLE OF SUXNIX</h3>
+              <p>(1 X 250 Veggie Caps Bottle)</p>
+            </div>
+
+            <div class="package-img">
+              <img src="//suxnix-dev.myshopify.com/cdn/shop/files/pricing_03.png?v=1737217949" alt="Product">
+            </div>
+
+            <div class="package-price">
+              <span class="currency">$</span>
+              <span class="amount">69</span>
+              <span class="per">Per Bottle</span>
+            </div>
+
+            <div class="package-details">
+              <p class="total">($414 TOTAL)</p>
+              <p class="savings">SAVE 14%</p>
+              <p class="shipping">+ Free Shipping</p>
+            </div>
+
+            <a href="#" class="package-buy-btn">
+              <span class="package-buy-btn-text">BUY NOW</span>
+              <small>365 DAY FULL MONEY BACK GUARANTEED</small>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonial-section">
+
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+      <div class="carousel-inner text-center">
+
+        <!-- REVIEW 1 -->
+        <div class="carousel-item active">
+          <div class="testimonial-content">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="review">
+              Becoming more involved in administration within the (MidMichigan) health system over
+              the years, I had been researching options for further education that would assist in this
+              transition and fit my busy schedule.
+            </p>
+
+            <img src="//suxnix-dev.myshopify.com/cdn/shop/files/testi_avatar03.jpg?v=1737218128" class="person">
+
+            <h4>JANETA COOPER</h4>
+
+          </div>
+        </div>
+
+
+        <!-- REVIEW 2 -->
+        <div class="carousel-item">
+          <div class="testimonial-content">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="review">
+              Becoming more involved in administration within the (MidMichigan) health system over
+              the years, I had been researching options for further education that would assist in this
+              transition and fit my busy schedule.
+            </p>
+
+            <img src="//suxnix-dev.myshopify.com/cdn/shop/files/testi_avatar01.jpg?v=1737218128" class="person">
+
+            <h4>LEMPOR KOOPER</h4>
+
+          </div>
+        </div>
+
+
+        <!-- REVIEW 3 -->
+        <div class="carousel-item">
+          <div class="testimonial-content">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="review">
+              Becoming more involved in administration within the (MidMichigan) health system over
+              the years, I had been researching options for further education that would assist in this
+              transition and fit my busy schedule.
+            </p>
+
+            <img src="//suxnix-dev.myshopify.com/cdn/shop/files/testi_avatar02.jpg?v=1737218128" class="person">
+
+            <h4>JANETA COOPER</h4>
+
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- LEFT ARROW -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+
+        <span class="arrow-btn">&#8592;</span>
+
+      </button>
+
+
+      <!-- RIGHT ARROW -->
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+
+        <span class="arrow-btn">&#8594;</span>
+
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="news-faq-section">
+    <div class="container">
+      <div class="row g-5 position-relative">
+
+        <div class="col-lg-6 pe-lg-5">
+          <div class="section-header mb-4">
+            <p class="subtitle text-uppercase">.. SUXNIX NEWS ..</p>
+            <h2 class="section-title fw-bold">LATEST NEWS</h2>
+          </div>
+
+          <div class="news-card d-flex align-items-center mb-4">
+            <div class="news-img-wrapper me-3">
+              <img src="https://suxnix-dev.myshopify.com/cdn/shop/articles/inner_blog_thumb03.jpg" alt="News">
+            </div>
+            <div class="news-info">
+              <div class="meta d-flex justify-content-between mb-1">
+                <span class="category text-muted">business</span>
+                <span class="date text-muted"><i class="far fa-clock"></i> January 16, 2025</span>
+              </div>
+              <h5 class="news-heading fw-bold mb-2 text-uppercase">Laboris nisi ut aliquip ex ea commod...</h5>
+              <div class="author-meta small">
+                Posted by - <span class="text-warning">Web Developer</span>
+                <span class="ms-3"><i class="far fa-envelope"></i> 0</span>
+                <span class="ms-2"><i class="far fa-eye"></i> k</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card d-flex align-items-center mb-4">
+            <div class="news-img-wrapper me-3">
+              <img src="https://suxnix-dev.myshopify.com/cdn/shop/articles/inner_blog_thumb02.jpg" alt="News">
+            </div>
+            <div class="news-info">
+              <div class="meta d-flex justify-content-between mb-1">
+                <span class="category text-muted">business</span>
+                <span class="date text-muted"><i class="far fa-clock"></i> January 16, 2025</span>
+              </div>
+              <h5 class="news-heading fw-bold mb-2 text-uppercase">Adipisicing elit sed do eiusmod temp...</h5>
+              <div class="author-meta small">
+                Posted by - <span class="text-warning">Web Developer</span>
+                <span class="ms-3"><i class="far fa-envelope"></i> 0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card d-flex align-items-center mb-4">
+            <div class="news-img-wrapper me-3">
+              <img src="https://suxnix-dev.myshopify.com/cdn/shop/articles/inner_blog_thumb01.jpg?v=1737015111"
+                alt="News">
+            </div>
+            <div class="news-info">
+              <div class="meta d-flex justify-content-between mb-1">
+                <span class="category text-muted">design</span>
+                <span class="date text-muted"><i class="far fa-clock"></i> January 16, 2025</span>
+              </div>
+              <h5 class="news-heading fw-bold mb-2 text-uppercase">Lorem ipsum dolor sit amet consecte...</h5>
+              <div class="author-meta small">
+                Posted by - <span class="text-warning">Web Developer</span>
+                <span class="ms-3"><i class="far fa-envelope"></i> 0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 ps-lg-5 border-start-custom">
+          <div class="section-header mb-4">
+            <p class="subtitle text-uppercase">.. COMMON QUESTIONS ..</p>
+            <h2 class="section-title fw-bold">FREQUENTLY ASKED QUESTIONS</h2>
+          </div>
+
+          <div class="accordion accordion-flush" id="faqAccordion">
+
+            <div class="accordion-item border-bottom">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq1">
+                  <span class="faq-number me-2">01.</span> SUXNIX INGREDIENTS PROVIDES A SEARCHABLE ?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  There are many variations of passages of lorem ipsum that available but the majority have alteration
+                  in
+                  some form by injected humour. There are many variations of passages.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq2">
+                  <span class="faq-number me-2">02.</span> HOW TO EDIT SUXNIX THEMES ?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  You can customize your theme through the built-in editor located in your account settings.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq3">
+                  <span class="faq-number me-2">03.</span> SUXNIX APP IS A POWERFUL APPLICATION ?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  Yes, our application provides real-time tracking and health insights at your fingertips.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq4">
+                  <span class="faq-number me-2">04.</span> LATEST VERSION THOROUGH SUXNIX POWERFUL ?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  The latest version includes optimized performance patches and enhanced security protocols.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-bottom">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faq5">
+                  <span class="faq-number me-2">05.</span> HOW TO TRACK MY ORDER ?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted small">
+                  Simply enter your order ID on our tracking page to get live updates on your shipment.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-overlap">
+    <div class="gallery-track">
+      <!-- Gallery items 1-6 -->
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post03_8902567f-4641-4a0d-8a5d-d9ab44870ead.jpg?v=1737134471"
+          alt="Gallery 1">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post04_f36edf63-f2ee-407c-ad8f-24edd6fcf69d.jpg?v=1737134471"
+          alt="Gallery 2">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post05_076fdf6c-6ffe-45f7-8388-6900702b3b4b.jpg?v=1737134471"
+          alt="Gallery 3">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post06_ec34de05-56ce-4943-96eb-fdbc6f239030.jpg?v=1737134471"
+          alt="Gallery 4">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post01_e129213d-f718-4e47-a5f4-d6ec8f7ab64d.jpg?v=1737134057"
+          alt="Gallery 5">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+
+      <!-- Duplicated for infinite scroll -->
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post03_8902567f-4641-4a0d-8a5d-d9ab44870ead.jpg?v=1737134471"
+          alt="Gallery 1">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post04_f36edf63-f2ee-407c-ad8f-24edd6fcf69d.jpg?v=1737134471"
+          alt="Gallery 2">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post05_076fdf6c-6ffe-45f7-8388-6900702b3b4b.jpg?v=1737134471"
+          alt="Gallery 3">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post06_ec34de05-56ce-4943-96eb-fdbc6f239030.jpg?v=1737134471"
+          alt="Gallery 4">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="https://suxnix-dev.myshopify.com/cdn/shop/files/instagram_post01_e129213d-f718-4e47-a5f4-d6ec8f7ab64d.jpg?v=1737134057"
+          alt="Gallery 5">
+        <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER START ===== -->
+  <footer class="footer-area">
+
+    <div class="footer-bg-leaf-left"></div>
+    <div class="footer-bg-leaf-right"></div>
+
+    <div class="container">
+      <div class="row gy-4 align-items-start">
+
+        <!-- LEFT -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <img src="https://suxnix-dev.myshopify.com/cdn/shop/files/white_logo.png?v=1737133588" alt="logo"
+              class="footer-logo">
+            <p class="footer-text">
+              Making beauty especially relating complot especial common questions
+              tend to recur through posts or queries standards vary orem donor command tei.
+            </p>
+
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-pinterest-p"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">ABOUT US</h5>
+          <ul class="footer-links">
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Product</a></li>
+          </ul>
+        </div>
+
+        <!-- SUPPORT -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">SUPPORT</h5>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Blog Post</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-title">CONTACT US</h5>
+
+          <div class="footer-contact">
+            <p>4140 Parker Rd. Allentown, New Mexico 31134</p>
+
+            <p><i class="fas fa-phone-alt"></i> +1 31-6555-0116</p>
+            <p><i class="fas fa-envelope"></i> Suxnix@example.com</p>
+            <p><i class="fas fa-globe"></i> www.suxnixdomain.com</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- bottom -->
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0">Copyright © 2025 Suxnix All Rights Reserved.</p>
+          </div>
+
+          <div class="col-md-6 text-center text-md-end">
+            <img
+              src="https://suxnix-dev.myshopify.com/cdn/shop/files/card_img_7d7d11a3-0daa-4469-956c-846a4c9b8acf.png?v=1737133834"
+              class="payment-img">
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+
+</body>
+
+</html>
